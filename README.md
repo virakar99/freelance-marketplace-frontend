@@ -1,17 +1,7 @@
-# kajKori 🚀
+# Freelance Marketplace
 
 **Find Freelancers. Post Tasks. Get Things Done.**
 
----
-![Banner](https://github.com/saidebinsabid/freelance-marketplace/blob/main/Website.png)
----
-
-
-
-## 🚀 Live Project Link
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-%20-%2300C853?style=for-the-badge&logo=appveyor)](https://kajkori-420.netlify.app/)
-
----
 
 ## 📖 Project Overview
 
@@ -181,12 +171,3 @@ cd freelance-marketplace
 npm run dev
 ```
 ---
-## 📞 Contact
-
-For any questions or feedback, please contact:
-
-- Email: ssaidebin1@gmail.com 
----
-
-Thank you for visiting KajKori!  
-Your reliable platform to get freelance tasks done efficiently.
